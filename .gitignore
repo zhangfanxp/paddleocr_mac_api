@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+models/
+logs/
+.api-key
+config.json
+.DS_Store
+*.pyc
+.env
